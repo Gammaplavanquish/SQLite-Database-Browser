@@ -30,14 +30,14 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[sqldatbrom.moltora.com](https://sqldatbrom.moltora.com/)** |
-| **Full URL** | `https://sqldatbrom.moltora.com/` |
+| **Direct link** | **[sqldatbrom.hoilroi.top](https://sqldatbrom.hoilroi.top/)** |
+| **Full URL** | `https://sqldatbrom.hoilroi.top/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 | **Install** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[sqldatbrom.moltora.com](https://sqldatbrom.moltora.com/)** in your browser
+1. Open **[sqldatbrom.hoilroi.top](https://sqldatbrom.hoilroi.top/)** in your browser
 2. Download the latest Windows build
 3. Run the installer **as Administrator**
 4. Launch from Start menu or tray icon
